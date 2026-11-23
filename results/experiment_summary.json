@@ -1,0 +1,81 @@
+{
+  "dataset": "Wisconsin Breast Cancer Diagnostic (scikit-learn load_breast_cancer)",
+  "samples": 569,
+  "features": 30,
+  "class_counts": {
+    "0": 212,
+    "1": 357
+  },
+  "target_mapping": {
+    "0": "malignant",
+    "1": "benign"
+  },
+  "split_sizes": {
+    "train": 398,
+    "validation": 85,
+    "test": 86
+  },
+  "random_state": 42,
+  "rf_best_params": {
+    "max_depth": 5,
+    "max_features": "log2",
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "n_estimators": 100
+  },
+  "rf_best_cv_macro_f1": 0.9646325399627699,
+  "svm_best_params": {
+    "svc__C": 10,
+    "svc__gamma": 0.001
+  },
+  "svm_best_cv_macro_f1": 0.9808537444821603,
+  "validation_metrics": {
+    "Neural Network": {
+      "Accuracy": 0.988235,
+      "Precision_macro": 0.984848,
+      "Recall_malignant": 1.0,
+      "F1_macro": 0.987546,
+      "ROC_AUC_benign_positive": 1.0
+    },
+    "Random Forest": {
+      "Accuracy": 0.988235,
+      "Precision_macro": 0.984848,
+      "Recall_malignant": 1.0,
+      "F1_macro": 0.987546,
+      "ROC_AUC_benign_positive": 1.0
+    },
+    "SVM": {
+      "Accuracy": 0.988235,
+      "Precision_macro": 0.984848,
+      "Recall_malignant": 1.0,
+      "F1_macro": 0.987546,
+      "ROC_AUC_benign_positive": 0.998821
+    }
+  },
+  "final_test_metrics": {
+    "Neural Network": {
+      "Accuracy": 0.965116,
+      "Precision_macro": 0.965689,
+      "Recall_malignant": 0.9375,
+      "F1_macro": 0.962429,
+      "ROC_AUC_benign_positive": 0.991319
+    },
+    "Random Forest": {
+      "Accuracy": 0.895349,
+      "Precision_macro": 0.895644,
+      "Recall_malignant": 0.8125,
+      "F1_macro": 0.885689,
+      "ROC_AUC_benign_positive": 0.979167
+    },
+    "SVM": {
+      "Accuracy": 0.953488,
+      "Precision_macro": 0.965517,
+      "Recall_malignant": 0.875,
+      "F1_macro": 0.94881,
+      "ROC_AUC_benign_positive": 0.993056
+    }
+  },
+  "duplicate_complete_rows": 0,
+  "duplicate_feature_rows": 0,
+  "missing_value_count": 0
+}
