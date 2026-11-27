@@ -38,11 +38,10 @@ The project uses the Wisconsin Breast Cancer Diagnostic dataset available throug
 breast-cancer-ml-project/
 ├── notebooks/
 │   └── Breast_Cancer_ML_Project.ipynb
-├── figures/                  # Add generated PNG figures here after running
-├── results/                  # Add generated CSV/JSON/TXT results here
-├── models/                   # Optional trained model exports
+├── figures/
+├── results/
+├── models/
 ├── report/
-│   └── Final_Report.md
 ├── README.md
 ├── requirements.txt
 └── .gitignore
@@ -54,7 +53,4 @@ The notebook reports accuracy, macro precision, malignant-class recall, macro F1
 ## Reproducibility
 The notebook uses `random_state=42` and fixed NumPy/TensorFlow seeds. Some variation can still occur across hardware, TensorFlow versions, and execution environments.
 
-## Authors
-- Student: [Your full name]
-- Course/section: [Course name and section]
-- Instructor: [Instructor name]
+ 
