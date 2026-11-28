@@ -8,13 +8,13 @@ This project compares three supervised-learning models for classifying breast ca
 
 The project uses the Wisconsin Breast Cancer Diagnostic dataset available through `sklearn.datasets.load_breast_cancer()`.
 
-**Educational-use disclaimer:** This project is for academic purposes only. It is not a medical device and must not be used to diagnose, screen, or guide treatment for any person.
+
 
 ## Dataset
 - 569 samples and 30 numeric features.
 - Binary target from scikit-learn: `0 = malignant`, `1 = benign`.
 - Expected class counts: 212 malignant and 357 benign.
-- The dataset is loaded directly from scikit-learn; no separate CSV download is required.
+- The dataset is loaded directly from scikit-learn.
 
 ## Workflow
 - Data inspection: shape, data types, missing values, duplicate rows, summary statistics.
@@ -27,15 +27,15 @@ The project uses the Wisconsin Breast Cancer Diagnostic dataset available throug
 - Evaluation: validation comparison, then final test-set metrics, confusion matrices, ROC curves, and model comparison chart.
 
 ## Run in Google Colab
-1. Upload `notebooks/Breast_Cancer_ML_Project.ipynb` to Google Colab.
+1. Upload `notebooksto Google Colab.
 2. Select Runtime → Run all.
 3. Wait for training and tuning to finish.
-4. The notebook writes figures, results, and trained models under `/content/breast_cancer_ml_project/`.
-5. At the end, download `/content/breast_cancer_ml_outputs.zip` from the Colab Files panel or use the download code printed by the notebook.
+4. The notebook writes figures, results, and trained models.
+5. At the end, download content from the Colab Files panel.
 
 ## Repository structure
 ```text
-breast-cancer-ml-project/
+ML-project/
 ├── notebooks/
 │   └── Breast_Cancer_ML_Project.ipynb
 ├── figures/
